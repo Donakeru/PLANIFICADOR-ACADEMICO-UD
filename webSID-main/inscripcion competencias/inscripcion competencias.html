@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redirigiendo… - Inscripción a Competencias SID</title>
+
+    <!-- Redirección inmediata para navegadores sin JS -->
+    <meta http-equiv="refresh" content="0; url=/webSID/inscripcion-competencias/inscripcion-competencias.html">
+
+    <!-- Redirección por JS (más rápida y evita dejar esta página en el historial) -->
+    <script>
+        // La ruta antigua tenía un espacio ("inscripcion competencias") que
+        // aparecía como %20 en los enlaces ya compartidos. Esta página puente
+        // mantiene esos enlaces funcionando redirigiendo a la nueva ruta con guion.
+        window.location.replace("/webSID/inscripcion-competencias/inscripcion-competencias.html");
+    </script>
+</head>
+
+<body>
+    <p>Redirigiendo a la página de inscripción…
+        Si no eres redirigido automáticamente,
+        <a href="/webSID/inscripcion-competencias/inscripcion-competencias.html">haz clic aquí</a>.
+    </p>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<div class="autocomplete-field relative flex flex-col gap-2">
+  <label class="autocomplete-label text-sm font-bold text-ink" [for]="id">{{ label }}</label>
+
+  <div class="input-container relative">
+    <svg class="search-icon pointer-events-none absolute left-4 top-1/2 size-5 -translate-y-1/2 text-muted" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="11" cy="11" r="6.5"></circle>
+      <path d="m16 16 4.5 4.5"></path>
+    </svg>
+
+    <input
+      #autocompleteInput
+      class="autocomplete-input min-h-13 w-full rounded-[0.85rem] border border-line bg-page py-3 pl-11 pr-4 text-[0.95rem] text-ink outline-none transition focus:border-brand focus:ring-4 focus:ring-brand-soft"
+      type="text"
+      [id]="id"
+      [value]="value"
+      [placeholder]="placeholder"
+      autocomplete="off"
+      role="combobox"
+      [attr.aria-expanded]="isOpen()"
+      [attr.aria-controls]="id + '-listbox'"
+      [attr.aria-activedescendant]="highlightedIndex() >= 0 ? optionId(highlightedIndex()) : null"
+      (input)="onInput($event)"
+      (focus)="openOptions()"
+      (keydown)="onKeydown($event)"
+    />
+  </div>
+
+  @if (isOpen() && filteredOptions().length > 0) {
+    <ul class="options-list absolute left-0 right-0 top-[calc(100%+0.35rem)] z-10 m-0 max-h-60 list-none overflow-y-auto rounded-[0.85rem] border border-line bg-surface p-1.5 shadow-xl" [id]="id + '-listbox'" role="listbox">
+      @for (option of filteredOptions(); track option; let index = $index) {
+        <li
+          class="option-item cursor-pointer rounded-[0.6rem] px-3.5 py-3 text-sm text-ink transition-colors hover:bg-brand-soft hover:text-brand"
+          [class.is-highlighted]="highlightedIndex() === index"
+          [id]="optionId(index)"
+          role="option"
+          [attr.aria-selected]="highlightedIndex() === index"
+          (mousedown)="$event.preventDefault()"
+          (click)="selectOption(option)"
+        >
+          {{ option }}
+        </li>
+      }
+    </ul>
+  } @else if (isOpen() && value.trim().length > 0) {
+    <p class="empty-message absolute left-0 right-0 top-[calc(100%+0.35rem)] z-10 m-0 rounded-[0.85rem] border border-line bg-surface p-3.5 text-sm text-muted shadow-xl" role="status">No encontramos coincidencias.</p>
+  }
+</div>

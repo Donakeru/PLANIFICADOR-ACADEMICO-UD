@@ -1,0 +1,44 @@
+<div class="details-overlay fixed inset-0 z-[100] grid place-items-center bg-[rgba(8,13,18,0.58)] p-4 backdrop-blur-sm" role="presentation" (click)="close()">
+  <article
+    class="details-modal w-full max-w-[34rem] overflow-auto rounded-2xl border border-line bg-surface shadow-2xl"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="group-details-title"
+    (click)="$event.stopPropagation()"
+  >
+    <header class="details-header flex items-start justify-between gap-4 border-b border-line p-5">
+      <div>
+        <p class="details-kicker">{{ subjectCode }}</p>
+        <h2 id="group-details-title" class="my-1 text-lg font-bold leading-tight text-ink">{{ subjectName }}</h2>
+        <p class="details-group">Grupo {{ groupLabel }}</p>
+      </div>
+      <button class="close-button grid size-9 shrink-0 place-items-center rounded-lg text-muted transition hover:bg-surface-hover hover:text-ink" type="button" aria-label="Cerrar detalles" (click)="close()">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18"></path>
+        </svg>
+      </button>
+    </header>
+
+    <div class="details-body p-5">
+      @if (conflictMessage) {
+        <p class="details-conflict mb-4 rounded-lg border border-rose-300 bg-rose-50/80 p-3 text-xs leading-relaxed text-rose-700 dark:border-rose-400/40 dark:bg-rose-400/10 dark:text-rose-300" role="status">{{ conflictMessage }}</p>
+      }
+
+      <h3 class="mb-3 text-sm font-bold text-ink">Horario y ubicación</h3>
+      <div class="schedule-list flex flex-col gap-2">
+        @for (schedule of offering.horario; track schedule.dia + schedule.hora + schedule.salon) {
+          <div class="schedule-item grid gap-3 rounded-lg border border-line bg-page p-3 max-[30rem]:grid-cols-1">
+            <div class="schedule-time flex flex-col gap-1 text-xs text-brand">
+              <strong>{{ dayLabel(schedule.dia) }}</strong>
+              <span class="font-bold text-ink">{{ schedule.hora }}</span>
+            </div>
+            <div class="schedule-info flex min-w-0 flex-col gap-1 text-xs text-ink">
+              <span>{{ schedule.docente ?? 'Docente no asignado' }}</span>
+              <small class="truncate text-[0.7rem] text-muted">{{ locationLabel(schedule) }}</small>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </article>
+</div>

@@ -1,0 +1,6031 @@
+{
+  "proyecto_curricular": "INGENIERIA DE SISTEMAS",
+  "facultad": "FACULTAD DE INGENIERIA",
+  "calendario": [
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-71",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 508",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 111",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-72",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "LOPEZ HERNANDEZ ALFREDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "ROJAS GALEANO SERGIO ANDRES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "LOPEZ HERNANDEZ ALFREDO"
+        }
+      ]
+    },
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "MONTENEGRO MARIN CARLOS ENRIQUE"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "MONTENEGRO MARIN CARLOS ENRIQUE"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 804",
+          "docente": "MONTENEGRO MARIN CARLOS ENRIQUE"
+        }
+      ]
+    },
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        }
+      ]
+    },
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "MOLINA ROMERO LEONARDO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "MOLINA ROMERO LEONARDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "MOLINA ROMERO LEONARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        }
+      ]
+    },
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        }
+      ]
+    },
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-87",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 403",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        }
+      ]
+    },
+    {
+      "codigo": "2",
+      "nombre_espacio_academico": "PROGRAMACION BASICA",
+      "GRP": "020-88",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "MALAVER PARRA JORGE HERNANDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "MALAVER PARRA JORGE HERNANDO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "MALAVER PARRA JORGE HERNANDO"
+        }
+      ]
+    },
+    {
+      "codigo": "4",
+      "nombre_espacio_academico": "CATEDRA FRANCISCO JOSE DE CALDAS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AUDITORIO",
+          "docente": "REINA RODRIGUEZ CARLOS ARTURO"
+        }
+      ]
+    },
+    {
+      "codigo": "4",
+      "nombre_espacio_academico": "CATEDRA FRANCISCO JOSE DE CALDAS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AUDITORIO",
+          "docente": "RAMIREZ VALENCIA MAGNOLIA"
+        }
+      ]
+    },
+    {
+      "codigo": "7",
+      "nombre_espacio_academico": "CALCULO INTEGRAL",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": "RAMIREZ LEAL ANDRES LEONARDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "RAMIREZ LEAL ANDRES LEONARDO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "RAMIREZ LEAL ANDRES LEONARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "7",
+      "nombre_espacio_academico": "CALCULO INTEGRAL",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "18-20",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 203",
+          "docente": null
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "18-20",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 402",
+          "docente": null
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 502",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "7",
+      "nombre_espacio_academico": "CALCULO INTEGRAL",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "CUERVO FERNANDEZ OMAR ANDRES"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "CUERVO FERNANDEZ OMAR ANDRES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "CUERVO FERNANDEZ OMAR ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "7",
+      "nombre_espacio_academico": "CALCULO INTEGRAL",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": null
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": null
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 502",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "7",
+      "nombre_espacio_academico": "CALCULO INTEGRAL",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "AMAYA BARRERA EDILMA ISABEL"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 305",
+          "docente": "AMAYA BARRERA EDILMA ISABEL"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "AMAYA BARRERA EDILMA ISABEL"
+        }
+      ]
+    },
+    {
+      "codigo": "8",
+      "nombre_espacio_academico": "HISTORIA Y CULTURA COLOMBIANA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "VALLEJO RUBEN DARIO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 503",
+          "docente": "VALLEJO RUBEN DARIO"
+        }
+      ]
+    },
+    {
+      "codigo": "8",
+      "nombre_espacio_academico": "HISTORIA Y CULTURA COLOMBIANA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "VALLEJO RUBEN DARIO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 503",
+          "docente": "VALLEJO RUBEN DARIO"
+        }
+      ]
+    },
+    {
+      "codigo": "8",
+      "nombre_espacio_academico": "HISTORIA Y CULTURA COLOMBIANA",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "REINA RODRIGUEZ CARLOS ARTURO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "REINA RODRIGUEZ CARLOS ARTURO"
+        }
+      ]
+    },
+    {
+      "codigo": "9",
+      "nombre_espacio_academico": "ALGEBRA LINEAL",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "TOLE GALVIS GERARDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "TOLE GALVIS GERARDO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "TOLE GALVIS GERARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "9",
+      "nombre_espacio_academico": "ALGEBRA LINEAL",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "GARCIA MARTIN ISMAEL"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "GARCIA MARTIN ISMAEL"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "GARCIA MARTIN ISMAEL"
+        }
+      ]
+    },
+    {
+      "codigo": "9",
+      "nombre_espacio_academico": "ALGEBRA LINEAL",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "NEIRA SANABRIA GLORIA INES"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 307",
+          "docente": "NEIRA SANABRIA GLORIA INES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 307",
+          "docente": "NEIRA SANABRIA GLORIA INES"
+        }
+      ]
+    },
+    {
+      "codigo": "9",
+      "nombre_espacio_academico": "ALGEBRA LINEAL",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": "ACOSTA LOPEZ ALBERTO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "18-20",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "ACOSTA LOPEZ ALBERTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "ACOSTA LOPEZ ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "10",
+      "nombre_espacio_academico": "PROGRAMACION ORIENTADA A OBJETOS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "ROJAS GALEANO SERGIO ANDRES"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "ROJAS GALEANO SERGIO ANDRES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "ROJAS GALEANO SERGIO ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "10",
+      "nombre_espacio_academico": "PROGRAMACION ORIENTADA A OBJETOS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 201",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        }
+      ]
+    },
+    {
+      "codigo": "10",
+      "nombre_espacio_academico": "PROGRAMACION ORIENTADA A OBJETOS",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "GELVEZ GARCIA NANCY YANETH"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "GELVEZ GARCIA NANCY YANETH"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "GELVEZ GARCIA NANCY YANETH"
+        }
+      ]
+    },
+    {
+      "codigo": "10",
+      "nombre_espacio_academico": "PROGRAMACION ORIENTADA A OBJETOS",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "MOLINA ROMERO LEONARDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "MOLINA ROMERO LEONARDO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "MOLINA ROMERO LEONARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "10",
+      "nombre_espacio_academico": "PROGRAMACION ORIENTADA A OBJETOS",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "MONTENEGRO MARIN CARLOS ENRIQUE"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "MONTENEGRO MARIN CARLOS ENRIQUE"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 502",
+          "docente": "MONTENEGRO MARIN CARLOS ENRIQUE"
+        }
+      ]
+    },
+    {
+      "codigo": "10",
+      "nombre_espacio_academico": "PROGRAMACION ORIENTADA A OBJETOS",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        }
+      ]
+    },
+    {
+      "codigo": "10",
+      "nombre_espacio_academico": "PROGRAMACION ORIENTADA A OBJETOS",
+      "GRP": "020-87",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 412",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 111",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "DIAZ HERNANDEZ MARIA FERNANDA"
+        }
+      ]
+    },
+    {
+      "codigo": "12",
+      "nombre_espacio_academico": "CATEDRA DEMOCRACIA Y CIUDADANIA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AUDITORIO",
+          "docente": "NAVARRETE LOPEZ ABEL ANTONIO"
+        }
+      ]
+    },
+    {
+      "codigo": "16",
+      "nombre_espacio_academico": "CALCULO MULTIVARIADO",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "RAMIREZ LEAL ANDRES LEONARDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 305",
+          "docente": "RAMIREZ LEAL ANDRES LEONARDO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 307",
+          "docente": "RAMIREZ LEAL ANDRES LEONARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "16",
+      "nombre_espacio_academico": "CALCULO MULTIVARIADO",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": "LEON PARADA FERNANDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": "LEON PARADA FERNANDO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "LEON PARADA FERNANDO"
+        }
+      ]
+    },
+    {
+      "codigo": "16",
+      "nombre_espacio_academico": "CALCULO MULTIVARIADO",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "18-20",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 402",
+          "docente": "REYES CASTELLANOS CESAR AUGUSTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "18-20",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 403",
+          "docente": "REYES CASTELLANOS CESAR AUGUSTO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "12-14",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 402",
+          "docente": "REYES CASTELLANOS CESAR AUGUSTO"
+        }
+      ]
+    },
+    {
+      "codigo": "18",
+      "nombre_espacio_academico": "ETICA Y BIOETICA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "TOCASUCHE GONZALEZ HELVER RICARDO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "TOCASUCHE GONZALEZ HELVER RICARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "47",
+      "nombre_espacio_academico": "ECONOMIA",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 404",
+          "docente": "ATARA CIFUENTES JOSE VICENTE"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "ATARA CIFUENTES JOSE VICENTE"
+        }
+      ]
+    },
+    {
+      "codigo": "47",
+      "nombre_espacio_academico": "ECONOMIA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "SARMIENTO GONZALEZ CAROLINA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 307",
+          "docente": "SARMIENTO GONZALEZ CAROLINA"
+        }
+      ]
+    },
+    {
+      "codigo": "47",
+      "nombre_espacio_academico": "ECONOMIA",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 204",
+          "docente": null
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 407",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "47",
+      "nombre_espacio_academico": "ECONOMIA",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "SARMIENTO GONZALEZ CAROLINA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "SARMIENTO GONZALEZ CAROLINA"
+        }
+      ]
+    },
+    {
+      "codigo": "53",
+      "nombre_espacio_academico": "INGENIERIA ECONOMICA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": null
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "53",
+      "nombre_espacio_academico": "INGENIERIA ECONOMICA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "NAVARRETE LOPEZ ABEL ANTONIO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 404",
+          "docente": "NAVARRETE LOPEZ ABEL ANTONIO"
+        }
+      ]
+    },
+    {
+      "codigo": "88",
+      "nombre_espacio_academico": "ECUACIONES DIFERENCIALES",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 401",
+          "docente": "TOLE GALVIS GERARDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "TOLE GALVIS GERARDO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "TOLE GALVIS GERARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "88",
+      "nombre_espacio_academico": "ECUACIONES DIFERENCIALES",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "REYES CASTELLANOS CESAR AUGUSTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "REYES CASTELLANOS CESAR AUGUSTO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "REYES CASTELLANOS CESAR AUGUSTO"
+        }
+      ]
+    },
+    {
+      "codigo": "88",
+      "nombre_espacio_academico": "ECUACIONES DIFERENCIALES",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 407",
+          "docente": "CHITIVA HUERTAS DIEGO ALBERTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "CHITIVA HUERTAS DIEGO ALBERTO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "CHITIVA HUERTAS DIEGO ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "409",
+      "nombre_espacio_academico": "TEORIA DE SISTEMAS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 403",
+          "docente": "VEGA VEGA ANSELMO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 404",
+          "docente": "VEGA VEGA ANSELMO"
+        }
+      ]
+    },
+    {
+      "codigo": "409",
+      "nombre_espacio_academico": "TEORIA DE SISTEMAS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "RINCON ROJAS EDGAR JACINTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "RINCON ROJAS EDGAR JACINTO"
+        }
+      ]
+    },
+    {
+      "codigo": "409",
+      "nombre_espacio_academico": "TEORIA DE SISTEMAS",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 403",
+          "docente": "VEGA VEGA ANSELMO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 403",
+          "docente": "VEGA VEGA ANSELMO"
+        }
+      ]
+    },
+    {
+      "codigo": "410",
+      "nombre_espacio_academico": "PROGRAMACION AVANZADA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": null
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": null
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "410",
+      "nombre_espacio_academico": "PROGRAMACION AVANZADA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "410",
+      "nombre_espacio_academico": "PROGRAMACION AVANZADA",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "ALVAREZ PLATA JOSE DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "410",
+      "nombre_espacio_academico": "PROGRAMACION AVANZADA",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 704",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "410",
+      "nombre_espacio_academico": "PROGRAMACION AVANZADA",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 412",
+          "docente": "GELVEZ GARCIA NANCY YANETH"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 506",
+          "docente": "GELVEZ GARCIA NANCY YANETH"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "GELVEZ GARCIA NANCY YANETH"
+        }
+      ]
+    },
+    {
+      "codigo": "412",
+      "nombre_espacio_academico": "TELEINFORMATICA I",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "TELLO CASTAÑEDA MARTHA LUCIA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "TELLO CASTAÑEDA MARTHA LUCIA"
+        }
+      ]
+    },
+    {
+      "codigo": "413",
+      "nombre_espacio_academico": "TENDENCIAS AVANZADAS DE INGENIERIA DE SOFTWARE",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        }
+      ]
+    },
+    {
+      "codigo": "414",
+      "nombre_espacio_academico": "FOTOGRAFIA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 402",
+          "docente": "FLOREZ OSORIO KAREN LORENA"
+        }
+      ]
+    },
+    {
+      "codigo": "414",
+      "nombre_espacio_academico": "FOTOGRAFIA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 302",
+          "docente": "FLOREZ OSORIO KAREN LORENA"
+        }
+      ]
+    },
+    {
+      "codigo": "415",
+      "nombre_espacio_academico": "MATEMATICAS ESPECIALES",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "AMAYA BARRERA EDILMA ISABEL"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 402",
+          "docente": "AMAYA BARRERA EDILMA ISABEL"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "AMAYA BARRERA EDILMA ISABEL"
+        }
+      ]
+    },
+    {
+      "codigo": "415",
+      "nombre_espacio_academico": "MATEMATICAS ESPECIALES",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 505",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 401",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "415",
+      "nombre_espacio_academico": "MATEMATICAS ESPECIALES",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 505",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 201",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "423",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION I",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        }
+      ]
+    },
+    {
+      "codigo": "423",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION I",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 412",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 209",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 412",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        }
+      ]
+    },
+    {
+      "codigo": "423",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION I",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 209",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        }
+      ]
+    },
+    {
+      "codigo": "423",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION I",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "MALAVER PARRA JORGE HERNANDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "MALAVER PARRA JORGE HERNANDO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "MALAVER PARRA JORGE HERNANDO"
+        }
+      ]
+    },
+    {
+      "codigo": "423",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION I",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "RODRIGUEZ FONSECA ANDRES ALEXANDER"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "RODRIGUEZ FONSECA ANDRES ALEXANDER"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "RODRIGUEZ FONSECA ANDRES ALEXANDER"
+        }
+      ]
+    },
+    {
+      "codigo": "423",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION I",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 308",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        }
+      ]
+    },
+    {
+      "codigo": "423",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION I",
+      "GRP": "020-87",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "423",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION I",
+      "GRP": "020-88",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        }
+      ]
+    },
+    {
+      "codigo": "426",
+      "nombre_espacio_academico": "FACTORES HUMANOS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "ESPINOSA RODRIGUEZ LILIA MARCELA"
+        }
+      ]
+    },
+    {
+      "codigo": "433",
+      "nombre_espacio_academico": "REALIZACION AUDIOVISUAL",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "FLOREZ OSORIO KAREN LORENA"
+        }
+      ]
+    },
+    {
+      "codigo": "433",
+      "nombre_espacio_academico": "REALIZACION AUDIOVISUAL",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "FLOREZ OSORIO KAREN LORENA"
+        }
+      ]
+    },
+    {
+      "codigo": "437",
+      "nombre_espacio_academico": "FUNDAMENTOS DE INGENIERIA DE SOFTWARE",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 804",
+          "docente": "BARON VELANDIA JULIO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "BARON VELANDIA JULIO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "BARON VELANDIA JULIO"
+        }
+      ]
+    },
+    {
+      "codigo": "437",
+      "nombre_espacio_academico": "FUNDAMENTOS DE INGENIERIA DE SOFTWARE",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "BOLAÑOS CASTRO SANDRO JAVIER"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "BOLAÑOS CASTRO SANDRO JAVIER"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "BOLAÑOS CASTRO SANDRO JAVIER"
+        }
+      ]
+    },
+    {
+      "codigo": "437",
+      "nombre_espacio_academico": "FUNDAMENTOS DE INGENIERIA DE SOFTWARE",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": null
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": null
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "437",
+      "nombre_espacio_academico": "FUNDAMENTOS DE INGENIERIA DE SOFTWARE",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "DIOSA HENRY ALBERTO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "DIOSA HENRY ALBERTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 203",
+          "docente": "DIOSA HENRY ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "437",
+      "nombre_espacio_academico": "FUNDAMENTOS DE INGENIERIA DE SOFTWARE",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "DELGADO GARCIA JOSE MARTIN"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "DELGADO GARCIA JOSE MARTIN"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 201",
+          "docente": "DELGADO GARCIA JOSE MARTIN"
+        }
+      ]
+    },
+    {
+      "codigo": "440",
+      "nombre_espacio_academico": "COMPOSICION FOTOGRAFICA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "FLOREZ OSORIO KAREN LORENA"
+        }
+      ]
+    },
+    {
+      "codigo": "440",
+      "nombre_espacio_academico": "COMPOSICION FOTOGRAFICA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "FLOREZ OSORIO KAREN LORENA"
+        }
+      ]
+    },
+    {
+      "codigo": "441",
+      "nombre_espacio_academico": "CIBERNETICA III",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "ESPITIA CUCHANGO HELBERT EDUARDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "ESPITIA CUCHANGO HELBERT EDUARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "443",
+      "nombre_espacio_academico": "DISEÑO ARQUITECTURAL DE SOFTWARE Y PATRONES",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "BOLAÑOS CASTRO SANDRO JAVIER"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "BOLAÑOS CASTRO SANDRO JAVIER"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 401",
+          "docente": "BOLAÑOS CASTRO SANDRO JAVIER"
+        }
+      ]
+    },
+    {
+      "codigo": "444",
+      "nombre_espacio_academico": "GEOMATICA I",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "GONZALEZ BUITRAGO GABRIEL HERNAN"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "GONZALEZ BUITRAGO GABRIEL HERNAN"
+        }
+      ]
+    },
+    {
+      "codigo": "445",
+      "nombre_espacio_academico": "SEMINARIO DE INGENIERIA DE SOFTWARE",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        }
+      ]
+    },
+    {
+      "codigo": "448",
+      "nombre_espacio_academico": "GESTION, CALIDAD, VERIFICACION Y VALIDACION DE SOFTWARE",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "MEDINA GARCIA VICTOR HUGO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 111",
+          "docente": "MEDINA GARCIA VICTOR HUGO"
+        }
+      ]
+    },
+    {
+      "codigo": "451",
+      "nombre_espacio_academico": "BASES DE DATOS I",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "MALAVER PARRA JORGE HERNANDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "MALAVER PARRA JORGE HERNANDO"
+        }
+      ]
+    },
+    {
+      "codigo": "460",
+      "nombre_espacio_academico": "MULTIMEDIA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "SOSA CARVAJAL YURLY MAYERLI"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        }
+      ]
+    },
+    {
+      "codigo": "463",
+      "nombre_espacio_academico": "GEOMATICA II",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "GONZALEZ BUITRAGO GABRIEL HERNAN"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "GONZALEZ BUITRAGO GABRIEL HERNAN"
+        }
+      ]
+    },
+    {
+      "codigo": "467",
+      "nombre_espacio_academico": "GRUPO DE INVESTIGACION II",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "SABADO",
+          "hora": "14-16",
+          "sede": "POR ASIGNAR",
+          "edificio": "POR ASIGNAR",
+          "salon": "POR ASIGNAR",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "469",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION III",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        }
+      ]
+    },
+    {
+      "codigo": "25941",
+      "nombre_espacio_academico": "CALCULO DIFERENCIAL",
+      "GRP": "020-71",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "SAENZ LESMES ROSS MARY"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "SAENZ LESMES ROSS MARY"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "SAENZ LESMES ROSS MARY"
+        }
+      ]
+    },
+    {
+      "codigo": "25941",
+      "nombre_espacio_academico": "CALCULO DIFERENCIAL",
+      "GRP": "020-72",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "GARCIA MARTIN ISMAEL"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "GARCIA MARTIN ISMAEL"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "GARCIA MARTIN ISMAEL"
+        }
+      ]
+    },
+    {
+      "codigo": "25941",
+      "nombre_espacio_academico": "CALCULO DIFERENCIAL",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "NEIRA SANABRIA GLORIA INES"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "NEIRA SANABRIA GLORIA INES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "NEIRA SANABRIA GLORIA INES"
+        }
+      ]
+    },
+    {
+      "codigo": "25941",
+      "nombre_espacio_academico": "CALCULO DIFERENCIAL",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "VILLADA DIAZ JOSE"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "VILLADA DIAZ JOSE"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "VILLADA DIAZ JOSE"
+        }
+      ]
+    },
+    {
+      "codigo": "25941",
+      "nombre_espacio_academico": "CALCULO DIFERENCIAL",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "LEON PARADA FERNANDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "LEON PARADA FERNANDO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "LEON PARADA FERNANDO"
+        }
+      ]
+    },
+    {
+      "codigo": "25941",
+      "nombre_espacio_academico": "CALCULO DIFERENCIAL",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-71",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 502",
+          "docente": "BERMUDEZ MANJARRES ANDRES DARIO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO FISICA 1",
+          "docente": "BERMUDEZ MANJARRES ANDRES DARIO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 201",
+          "docente": "BERMUDEZ MANJARRES ANDRES DARIO"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-72",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 305",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO FISICA 1",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-73",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 109",
+          "docente": "RAMIREZ POSADA MARTA PATRICIA"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 109",
+          "docente": "RAMIREZ POSADA MARTA PATRICIA"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "POR ASIGNAR",
+          "edificio": "POR ASIGNAR",
+          "salon": "POR ASIGNAR",
+          "docente": "RAMIREZ POSADA MARTA PATRICIA"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-74",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 109",
+          "docente": "JARA HUERFANO ALVARO ESNEIDER"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 109",
+          "docente": "JARA HUERFANO ALVARO ESNEIDER"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "POR ASIGNAR",
+          "edificio": "POR ASIGNAR",
+          "salon": "POR ASIGNAR",
+          "docente": "JARA HUERFANO ALVARO ESNEIDER"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "HURTADO BETANCOURT JUAN CARLOS"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 305",
+          "docente": "HURTADO BETANCOURT JUAN CARLOS"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "JARA HUERFANO ALVARO ESNEIDER"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "GARZON VELANDIA RAFAEL EDUARDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "GARZON VELANDIA RAFAEL EDUARDO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO 3",
+          "docente": "SANCHEZ CHOACHI JOHAN SEBASTIAN"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "GARZON VELANDIA RAFAEL EDUARDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 205",
+          "docente": "GARZON VELANDIA RAFAEL EDUARDO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "QUIÑONES SERRANO JORGE ARTURO"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO FISICA 1",
+          "docente": "MARIN MEDINA NATHALY MELINA"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "SANCHEZ CHOACHI JOHAN SEBASTIAN"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "SANCHEZ CHOACHI JOHAN SEBASTIAN"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "RAMIREZ POSADA MARTA PATRICIA"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 804",
+          "docente": "RAMIREZ POSADA MARTA PATRICIA"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": "RAMIREZ POSADA MARTA PATRICIA"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO FISICA 1",
+          "docente": "JARA HUERFANO ALVARO ESNEIDER"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 300",
+          "docente": "QUIÑONES SERRANO JORGE ARTURO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 201",
+          "docente": "QUIÑONES SERRANO JORGE ARTURO"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-87",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO 1",
+          "docente": "HURTADO BETANCOURT JUAN CARLOS"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "HURTADO BETANCOURT JUAN CARLOS"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO FISICA 1",
+          "docente": "BARRERA TORRES JORGE IVAN"
+        }
+      ]
+    },
+    {
+      "codigo": "25942",
+      "nombre_espacio_academico": "FISICA NEWTONIANA",
+      "GRP": "020-88",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "BERMUDEZ MANJARRES ANDRES DARIO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO 2",
+          "docente": "BERMUDEZ MANJARRES ANDRES DARIO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "MARIN MEDINA NATHALY MELINA"
+        }
+      ]
+    },
+    {
+      "codigo": "25943",
+      "nombre_espacio_academico": "SEMINARIO DE INTRODUCCION A INGENIERIA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "VEGA VEGA ANSELMO"
+        }
+      ]
+    },
+    {
+      "codigo": "25943",
+      "nombre_espacio_academico": "SEMINARIO DE INTRODUCCION A INGENIERIA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "RODRIGUEZ FONSECA ANDRES ALEXANDER"
+        }
+      ]
+    },
+    {
+      "codigo": "25943",
+      "nombre_espacio_academico": "SEMINARIO DE INTRODUCCION A INGENIERIA",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "VEGA VEGA ANSELMO"
+        }
+      ]
+    },
+    {
+      "codigo": "25943",
+      "nombre_espacio_academico": "SEMINARIO DE INTRODUCCION A INGENIERIA",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "MUÑOZ GARZON MABEL RUBIELA"
+        }
+      ]
+    },
+    {
+      "codigo": "25944",
+      "nombre_espacio_academico": "ELECTROMAGNETISMO",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 109",
+          "docente": "RAMIREZ POSADA MARTA PATRICIA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "GARZON VELANDIA RAFAEL EDUARDO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 401",
+          "docente": "RAMIREZ POSADA MARTA PATRICIA"
+        }
+      ]
+    },
+    {
+      "codigo": "25944",
+      "nombre_espacio_academico": "ELECTROMAGNETISMO",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 03",
+          "docente": "QUIÑONES SERRANO JORGE ARTURO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 403",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 502",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "25944",
+      "nombre_espacio_academico": "ELECTROMAGNETISMO",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 03",
+          "docente": "HURTADO BETANCOURT JUAN CARLOS"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 302",
+          "docente": "HURTADO BETANCOURT JUAN CARLOS"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 302",
+          "docente": "HURTADO BETANCOURT JUAN CARLOS"
+        }
+      ]
+    },
+    {
+      "codigo": "25944",
+      "nombre_espacio_academico": "ELECTROMAGNETISMO",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 201",
+          "docente": "BERMUDEZ MANJARRES ANDRES DARIO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 201",
+          "docente": "BERMUDEZ MANJARRES ANDRES DARIO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "QUIÑONES SERRANO JORGE ARTURO"
+        }
+      ]
+    },
+    {
+      "codigo": "25944",
+      "nombre_espacio_academico": "ELECTROMAGNETISMO",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "GARZON VELANDIA RAFAEL EDUARDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 403",
+          "docente": "MARIN MEDINA NATHALY MELINA"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "MARIN MEDINA NATHALY MELINA"
+        }
+      ]
+    },
+    {
+      "codigo": "25944",
+      "nombre_espacio_academico": "ELECTROMAGNETISMO",
+      "GRP": "020-87",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 201",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "25944",
+      "nombre_espacio_academico": "ELECTROMAGNETISMO",
+      "GRP": "020-88",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 401",
+          "docente": "DUARTE CHAVEZ JAVIER ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "25944",
+      "nombre_espacio_academico": "ELECTROMAGNETISMO",
+      "GRP": "020-90",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO DE FISICA 02",
+          "docente": "JARA HUERFANO ALVARO ESNEIDER"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO 1",
+          "docente": "JARA HUERFANO ALVARO ESNEIDER"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "LABORATORIO 1",
+          "docente": "JARA HUERFANO ALVARO ESNEIDER"
+        }
+      ]
+    },
+    {
+      "codigo": "25956",
+      "nombre_espacio_academico": "FORMULACION Y EVALUACION DE PROYECTOS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 504",
+          "docente": null
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 407",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "25956",
+      "nombre_espacio_academico": "FORMULACION Y EVALUACION DE PROYECTOS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": null
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 204",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "26130",
+      "nombre_espacio_academico": "MATEMATICAS DISCRETAS",
+      "GRP": "020-71",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 201",
+          "docente": "POVEDA CHAVES ROBERTO MANUEL"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 201",
+          "docente": "POVEDA CHAVES ROBERTO MANUEL"
+        }
+      ]
+    },
+    {
+      "codigo": "26130",
+      "nombre_espacio_academico": "MATEMATICAS DISCRETAS",
+      "GRP": "020-72",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "GARCIA MARTIN ISMAEL"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 405",
+          "docente": "GARCIA MARTIN ISMAEL"
+        }
+      ]
+    },
+    {
+      "codigo": "26130",
+      "nombre_espacio_academico": "MATEMATICAS DISCRETAS",
+      "GRP": "020-74",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "LOZANO LUNA LUIS ALBERTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "LOZANO LUNA LUIS ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26130",
+      "nombre_espacio_academico": "MATEMATICAS DISCRETAS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "TOLE GALVIS GERARDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "TOLE GALVIS GERARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "26130",
+      "nombre_espacio_academico": "MATEMATICAS DISCRETAS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "MARIN GAVIRIA ISAIAS DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "26130",
+      "nombre_espacio_academico": "MATEMATICAS DISCRETAS",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "PINEDA PEREZ CESAR AUGUSTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "PINEDA PEREZ CESAR AUGUSTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26130",
+      "nombre_espacio_academico": "MATEMATICAS DISCRETAS",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "POVEDA CHAVES ROBERTO MANUEL"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "POVEDA CHAVES ROBERTO MANUEL"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-71",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "SOSA CARVAJAL YURLY MAYERLI"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "SOSA CARVAJAL YURLY MAYERLI"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 502",
+          "docente": "SOSA CARVAJAL YURLY MAYERLI"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-72",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "DELGADO GARCIA JOSE MARTIN"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 502",
+          "docente": "DELGADO GARCIA JOSE MARTIN"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "DELGADO GARCIA JOSE MARTIN"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-73",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 203",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-74",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 203",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "ROMERO VILLALOBOS OSWALDO ALBERTO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "ROMERO VILLALOBOS OSWALDO ALBERTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "ROMERO VILLALOBOS OSWALDO ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "ROMERO VILLALOBOS OSWALDO ALBERTO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "ROMERO VILLALOBOS OSWALDO ALBERTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "ROMERO VILLALOBOS OSWALDO ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "GUERRERO VARONA JORGE FERNANDO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "GUERRERO VARONA JORGE FERNANDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "GUERRERO VARONA JORGE FERNANDO"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "LEAL LARA DANIEL DAVID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "LEAL LARA DANIEL DAVID"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "LEAL LARA DANIEL DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "TORRES CASTILLO JONATHAN ROBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-87",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 412",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        }
+      ]
+    },
+    {
+      "codigo": "26131",
+      "nombre_espacio_academico": "ARQUITECTURA DE COMPUTADORES",
+      "GRP": "020-88",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "RODRIGUEZ FONSECA ANDRES ALEXANDER"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "RODRIGUEZ FONSECA ANDRES ALEXANDER"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "RODRIGUEZ FONSECA ANDRES ALEXANDER"
+        }
+      ]
+    },
+    {
+      "codigo": "26132",
+      "nombre_espacio_academico": "PROBABILIDAD Y ESTADISTICA",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 504",
+          "docente": "GUERRERO MORENO DIEGO GERMAN"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 201",
+          "docente": "GUERRERO MORENO DIEGO GERMAN"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 407",
+          "docente": "GUERRERO MORENO DIEGO GERMAN"
+        }
+      ]
+    },
+    {
+      "codigo": "26132",
+      "nombre_espacio_academico": "PROBABILIDAD Y ESTADISTICA",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 402",
+          "docente": "CUERVO FERNANDEZ OMAR ANDRES"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 203",
+          "docente": "CUERVO FERNANDEZ OMAR ANDRES"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 203",
+          "docente": "CUERVO FERNANDEZ OMAR ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26132",
+      "nombre_espacio_academico": "PROBABILIDAD Y ESTADISTICA",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": "PINEDA PEREZ CESAR AUGUSTO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "PINEDA PEREZ CESAR AUGUSTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 405",
+          "docente": "PINEDA PEREZ CESAR AUGUSTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26132",
+      "nombre_espacio_academico": "PROBABILIDAD Y ESTADISTICA",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "ACOSTA LOPEZ ALBERTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "ACOSTA LOPEZ ALBERTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 307",
+          "docente": "ACOSTA LOPEZ ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26133",
+      "nombre_espacio_academico": "ANALISIS Y DISEÑO DE SISTEMAS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "SARMIENTO GONZALEZ CAROLINA"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "SARMIENTO GONZALEZ CAROLINA"
+        }
+      ]
+    },
+    {
+      "codigo": "26133",
+      "nombre_espacio_academico": "ANALISIS Y DISEÑO DE SISTEMAS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 303",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 205",
+          "docente": "SALAZAR FAJARDO SANTIAGO"
+        }
+      ]
+    },
+    {
+      "codigo": "26133",
+      "nombre_espacio_academico": "ANALISIS Y DISEÑO DE SISTEMAS",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "MUÑOZ GARZON MABEL RUBIELA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "MUÑOZ GARZON MABEL RUBIELA"
+        }
+      ]
+    },
+    {
+      "codigo": "26133",
+      "nombre_espacio_academico": "ANALISIS Y DISEÑO DE SISTEMAS",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "SARMIENTO GONZALEZ CAROLINA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 301",
+          "docente": "SARMIENTO GONZALEZ CAROLINA"
+        }
+      ]
+    },
+    {
+      "codigo": "26133",
+      "nombre_espacio_academico": "ANALISIS Y DISEÑO DE SISTEMAS",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": null
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "26133",
+      "nombre_espacio_academico": "ANALISIS Y DISEÑO DE SISTEMAS",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 305",
+          "docente": "RINCON ROJAS EDGAR JACINTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 202",
+          "docente": "RINCON ROJAS EDGAR JACINTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26135",
+      "nombre_espacio_academico": "METODOS NUMERICOS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "RAMIREZ LEAL ANDRES LEONARDO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "RAMIREZ LEAL ANDRES LEONARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "26135",
+      "nombre_espacio_academico": "METODOS NUMERICOS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 504",
+          "docente": "CHITIVA HUERTAS DIEGO ALBERTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 402",
+          "docente": "CHITIVA HUERTAS DIEGO ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26135",
+      "nombre_espacio_academico": "METODOS NUMERICOS",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 802",
+          "docente": "TARQUINO APARICIO JONATTAN MORRISON"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 307",
+          "docente": "TARQUINO APARICIO JONATTAN MORRISON"
+        }
+      ]
+    },
+    {
+      "codigo": "26135",
+      "nombre_espacio_academico": "METODOS NUMERICOS",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 402",
+          "docente": "POVEDA CHAVES ROBERTO MANUEL"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 202",
+          "docente": "POVEDA CHAVES ROBERTO MANUEL"
+        }
+      ]
+    },
+    {
+      "codigo": "26136",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION II",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "FLOREZ BAEZ JULIO CESAR"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 202",
+          "docente": "FLOREZ BAEZ JULIO CESAR"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 202",
+          "docente": "FLOREZ BAEZ JULIO CESAR"
+        }
+      ]
+    },
+    {
+      "codigo": "26136",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION II",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 202",
+          "docente": "ACOSTA RODRIGUEZ RAFAEL ANTONIO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "ACOSTA RODRIGUEZ RAFAEL ANTONIO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "ACOSTA RODRIGUEZ RAFAEL ANTONIO"
+        }
+      ]
+    },
+    {
+      "codigo": "26136",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION II",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "FLOREZ BAEZ JULIO CESAR"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 202",
+          "docente": "FLOREZ BAEZ JULIO CESAR"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 202",
+          "docente": "FLOREZ BAEZ JULIO CESAR"
+        }
+      ]
+    },
+    {
+      "codigo": "26136",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION II",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 204",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "HERRERA JIMENEZ SIMAR ENRIQUE"
+        }
+      ]
+    },
+    {
+      "codigo": "26136",
+      "nombre_espacio_academico": "CIENCIAS DE LA COMPUTACION II",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 501",
+          "docente": "ACOSTA RODRIGUEZ RAFAEL ANTONIO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "ACOSTA RODRIGUEZ RAFAEL ANTONIO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "ACOSTA RODRIGUEZ RAFAEL ANTONIO"
+        }
+      ]
+    },
+    {
+      "codigo": "26137",
+      "nombre_espacio_academico": "MODELOS DE PROGRAMACION",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "BOCANEGRA GARCIA JOSE JOAQUIN"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "BOCANEGRA GARCIA JOSE JOAQUIN"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 204",
+          "docente": "BOCANEGRA GARCIA JOSE JOAQUIN"
+        }
+      ]
+    },
+    {
+      "codigo": "26137",
+      "nombre_espacio_academico": "MODELOS DE PROGRAMACION",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 207",
+          "docente": null
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": null
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "26137",
+      "nombre_espacio_academico": "MODELOS DE PROGRAMACION",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 402",
+          "docente": "BARON VELANDIA JULIO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "BARON VELANDIA JULIO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "BARON VELANDIA JULIO"
+        }
+      ]
+    },
+    {
+      "codigo": "26137",
+      "nombre_espacio_academico": "MODELOS DE PROGRAMACION",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "DIOSA HENRY ALBERTO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "DIOSA HENRY ALBERTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "DIOSA HENRY ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26137",
+      "nombre_espacio_academico": "MODELOS DE PROGRAMACION",
+      "GRP": "020-86",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": null
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": null
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "26138",
+      "nombre_espacio_academico": "INVESTIGACION DE OPERACIONES I",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "PEÑA REYES ANA MARIA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "PEÑA REYES ANA MARIA"
+        }
+      ]
+    },
+    {
+      "codigo": "26138",
+      "nombre_espacio_academico": "INVESTIGACION DE OPERACIONES I",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 503",
+          "docente": "BEJARANO GARZON LILIAN ASTRID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 503",
+          "docente": "BEJARANO GARZON LILIAN ASTRID"
+        }
+      ]
+    },
+    {
+      "codigo": "26138",
+      "nombre_espacio_academico": "INVESTIGACION DE OPERACIONES I",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 403",
+          "docente": "PEÑA FLOREZ LUIS ALFONSO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 403",
+          "docente": "PEÑA FLOREZ LUIS ALFONSO"
+        }
+      ]
+    },
+    {
+      "codigo": "26138",
+      "nombre_espacio_academico": "INVESTIGACION DE OPERACIONES I",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 205",
+          "docente": "PEÑA FLOREZ LUIS ALFONSO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 504",
+          "docente": "PEÑA FLOREZ LUIS ALFONSO"
+        }
+      ]
+    },
+    {
+      "codigo": "26139",
+      "nombre_espacio_academico": "FUNDAMENTOS DE REDES DE COMUNICACIONES",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "POR ASIGNAR",
+          "edificio": "POR ASIGNAR",
+          "salon": "POR ASIGNAR",
+          "docente": "GAONA GARCIA PAULO ALONSO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "GAONA GARCIA PAULO ALONSO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "GAONA GARCIA PAULO ALONSO"
+        }
+      ]
+    },
+    {
+      "codigo": "26139",
+      "nombre_espacio_academico": "FUNDAMENTOS DE REDES DE COMUNICACIONES",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "MARTINEZ ALAYON CARLOS ANDRES"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 704",
+          "docente": "MARTINEZ ALAYON CARLOS ANDRES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "MARTINEZ ALAYON CARLOS ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26139",
+      "nombre_espacio_academico": "FUNDAMENTOS DE REDES DE COMUNICACIONES",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "SALCEDO PARRA OCTAVIO JOSE"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "SALCEDO PARRA OCTAVIO JOSE"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 401",
+          "docente": "SALCEDO PARRA OCTAVIO JOSE"
+        }
+      ]
+    },
+    {
+      "codigo": "26139",
+      "nombre_espacio_academico": "FUNDAMENTOS DE REDES DE COMUNICACIONES",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "MARTINEZ ALAYON CARLOS ANDRES"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 109",
+          "docente": "MARTINEZ ALAYON CARLOS ANDRES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "MARTINEZ ALAYON CARLOS ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26139",
+      "nombre_espacio_academico": "FUNDAMENTOS DE REDES DE COMUNICACIONES",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 506",
+          "docente": "LOPEZ SARMIENTO DANILO ALFONSO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "LOPEZ SARMIENTO DANILO ALFONSO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "LOPEZ SARMIENTO DANILO ALFONSO"
+        }
+      ]
+    },
+    {
+      "codigo": "26140",
+      "nombre_espacio_academico": "BASES DE DATOS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "LEAL LARA DANIEL DAVID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "LEAL LARA DANIEL DAVID"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "LEAL LARA DANIEL DAVID"
+        }
+      ]
+    },
+    {
+      "codigo": "26140",
+      "nombre_espacio_academico": "BASES DE DATOS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "VANEGAS AYALA SEBASTIAN CAMILO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "VANEGAS AYALA SEBASTIAN CAMILO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "VANEGAS AYALA SEBASTIAN CAMILO"
+        }
+      ]
+    },
+    {
+      "codigo": "26140",
+      "nombre_espacio_academico": "BASES DE DATOS",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "LOBO QUINTERO RENE ALEJANDRO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "LOBO QUINTERO RENE ALEJANDRO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "LOBO QUINTERO RENE ALEJANDRO"
+        }
+      ]
+    },
+    {
+      "codigo": "26140",
+      "nombre_espacio_academico": "BASES DE DATOS",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "VARON ROBAYO JHON ALEJANDRO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "VARON ROBAYO JHON ALEJANDRO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 601",
+          "docente": "VARON ROBAYO JHON ALEJANDRO"
+        }
+      ]
+    },
+    {
+      "codigo": "26140",
+      "nombre_espacio_academico": "BASES DE DATOS",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "LOBO QUINTERO RENE ALEJANDRO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "LOBO QUINTERO RENE ALEJANDRO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "LOBO QUINTERO RENE ALEJANDRO"
+        }
+      ]
+    },
+    {
+      "codigo": "26141",
+      "nombre_espacio_academico": "FUNDAMENTOS DE CIENCIAS DE SISTEMAS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "TELLEZ CASTRO DUVAN ANDRES"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "TELLEZ CASTRO DUVAN ANDRES"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 508",
+          "docente": "TELLEZ CASTRO DUVAN ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26141",
+      "nombre_espacio_academico": "FUNDAMENTOS DE CIENCIAS DE SISTEMAS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 203",
+          "docente": "PEÑA REYES ANA MARIA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "PEÑA REYES ANA MARIA"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "PEÑA REYES ANA MARIA"
+        }
+      ]
+    },
+    {
+      "codigo": "26141",
+      "nombre_espacio_academico": "FUNDAMENTOS DE CIENCIAS DE SISTEMAS",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "POR ASIGNAR",
+          "edificio": "POR ASIGNAR",
+          "salon": "POR ASIGNAR",
+          "docente": "GUERRERO VARONA JORGE FERNANDO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "GUERRERO VARONA JORGE FERNANDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 504",
+          "docente": "GUERRERO VARONA JORGE FERNANDO"
+        }
+      ]
+    },
+    {
+      "codigo": "26141",
+      "nombre_espacio_academico": "FUNDAMENTOS DE CIENCIAS DE SISTEMAS",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 202",
+          "docente": "ESPITIA CUCHANGO HELBERT EDUARDO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 508",
+          "docente": "ESPITIA CUCHANGO HELBERT EDUARDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 508",
+          "docente": "ESPITIA CUCHANGO HELBERT EDUARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "26141",
+      "nombre_espacio_academico": "FUNDAMENTOS DE CIENCIAS DE SISTEMAS",
+      "GRP": "020-85",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 111",
+          "docente": "SUAREZ PARRA CESAR AUGUSTO"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 111",
+          "docente": "SUAREZ PARRA CESAR AUGUSTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 111",
+          "docente": "SUAREZ PARRA CESAR AUGUSTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26142",
+      "nombre_espacio_academico": "INVESTIGACION DE OPERACIONES II",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 503",
+          "docente": "BEJARANO GARZON LILIAN ASTRID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 503",
+          "docente": "BEJARANO GARZON LILIAN ASTRID"
+        }
+      ]
+    },
+    {
+      "codigo": "26142",
+      "nombre_espacio_academico": "INVESTIGACION DE OPERACIONES II",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 503",
+          "docente": "BEJARANO GARZON LILIAN ASTRID"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 503",
+          "docente": "BEJARANO GARZON LILIAN ASTRID"
+        }
+      ]
+    },
+    {
+      "codigo": "26142",
+      "nombre_espacio_academico": "INVESTIGACION DE OPERACIONES II",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 504",
+          "docente": null
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 404",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "26143",
+      "nombre_espacio_academico": "PROCESOS ESTOCASTICOS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "PINEDA PEREZ CESAR AUGUSTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 34",
+          "edificio": "CALLE 34",
+          "salon": "AULA 501",
+          "docente": "PINEDA PEREZ CESAR AUGUSTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26143",
+      "nombre_espacio_academico": "PROCESOS ESTOCASTICOS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "CHITIVA HUERTAS DIEGO ALBERTO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "CHITIVA HUERTAS DIEGO ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26143",
+      "nombre_espacio_academico": "PROCESOS ESTOCASTICOS",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 404",
+          "docente": "TELLEZ CASTRO DUVAN ANDRES"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 403",
+          "docente": "TELLEZ CASTRO DUVAN ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26148",
+      "nombre_espacio_academico": "SISTEMAS OPERATIVOS",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "ROMERO VILLALOBOS OSWALDO ALBERTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "ROMERO VILLALOBOS OSWALDO ALBERTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26148",
+      "nombre_espacio_academico": "SISTEMAS OPERATIVOS",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "JUEVES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "FUENMAYOR RIVADENEIR GERALD BREEK"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "18-20",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 412",
+          "docente": "FUENMAYOR RIVADENEIR GERALD BREEK"
+        }
+      ]
+    },
+    {
+      "codigo": "26148",
+      "nombre_espacio_academico": "SISTEMAS OPERATIVOS",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": null
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "26148",
+      "nombre_espacio_academico": "SISTEMAS OPERATIVOS",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "DELGADO GARCIA JOSE MARTIN"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "DELGADO GARCIA JOSE MARTIN"
+        }
+      ]
+    },
+    {
+      "codigo": "26149",
+      "nombre_espacio_academico": "TEORIA DE LA INFORMACION",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 407",
+          "docente": "BOCANEGRA GARCIA JOSE JOAQUIN"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 402",
+          "docente": "BOCANEGRA GARCIA JOSE JOAQUIN"
+        }
+      ]
+    },
+    {
+      "codigo": "26149",
+      "nombre_espacio_academico": "TEORIA DE LA INFORMACION",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": "TELLO CASTAÑEDA MARTHA LUCIA"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "TELLO CASTAÑEDA MARTHA LUCIA"
+        }
+      ]
+    },
+    {
+      "codigo": "26150",
+      "nombre_espacio_academico": "METODOLOGIA DE LA INVESTIGACION",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 401",
+          "docente": "MARTINEZ ALAYON CARLOS ANDRES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 801",
+          "docente": "MARTINEZ ALAYON CARLOS ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26150",
+      "nombre_espacio_academico": "METODOLOGIA DE LA INVESTIGACION",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 308",
+          "docente": "ESPITIA CUCHANGO HELBERT EDUARDO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 308",
+          "docente": "ESPITIA CUCHANGO HELBERT EDUARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "26150",
+      "nombre_espacio_academico": "METODOLOGIA DE LA INVESTIGACION",
+      "GRP": "020-83",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 404",
+          "docente": "TELLEZ CASTRO DUVAN ANDRES"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 406",
+          "docente": "TELLEZ CASTRO DUVAN ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26150",
+      "nombre_espacio_academico": "METODOLOGIA DE LA INVESTIGACION",
+      "GRP": "020-84",
+      "horario": [
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "RINCON ROJAS EDGAR JACINTO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "RINCON ROJAS EDGAR JACINTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26154",
+      "nombre_espacio_academico": "INGENIERIA DE REQUERIMIENTOS (RF 1)",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "FUENMAYOR RIVADENEIR GERALD BREEK"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "FUENMAYOR RIVADENEIR GERALD BREEK"
+        }
+      ]
+    },
+    {
+      "codigo": "26155",
+      "nombre_espacio_academico": "DISEÑO DE SOFTWARE (RF 1)",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "RAMIREZ AREVALO HELIO HENRY"
+        }
+      ]
+    },
+    {
+      "codigo": "26156",
+      "nombre_espacio_academico": "CONSTRUCCION DE SOFTWARE (RF 1)",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "MOLINA ROMERO LEONARDO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "MOLINA ROMERO LEONARDO"
+        }
+      ]
+    },
+    {
+      "codigo": "26157",
+      "nombre_espacio_academico": "CALIDAD DE SOFTWARE (RF 1)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 503",
+          "docente": "LOPEZ HERNANDEZ ALFREDO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "LOPEZ HERNANDEZ ALFREDO"
+        }
+      ]
+    },
+    {
+      "codigo": "26158",
+      "nombre_espacio_academico": "ESTADISTICA MULTIDIMENSIONAL (RF 2)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 404",
+          "docente": "VARON ROBAYO JHON ALEJANDRO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 404",
+          "docente": "VARON ROBAYO JHON ALEJANDRO"
+        }
+      ]
+    },
+    {
+      "codigo": "26159",
+      "nombre_espacio_academico": "BASES DE DATOS AVANZADAS (RF 2)",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 505",
+          "docente": "LOBO QUINTERO RENE ALEJANDRO"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "LOBO QUINTERO RENE ALEJANDRO"
+        }
+      ]
+    },
+    {
+      "codigo": "26160",
+      "nombre_espacio_academico": "MINERIA DE DATOS (RF 2)",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "VARON ROBAYO JHON ALEJANDRO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 601",
+          "docente": "VARON ROBAYO JHON ALEJANDRO"
+        }
+      ]
+    },
+    {
+      "codigo": "26161",
+      "nombre_espacio_academico": "PROGRAMACION PARA ANALISIS DE DATOS (RF 2)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 701",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26162",
+      "nombre_espacio_academico": "REDES DE DATOS I (RF 3)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "JARAMILLO MORENO BEATRIZ ELISA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "JARAMILLO MORENO BEATRIZ ELISA"
+        }
+      ]
+    },
+    {
+      "codigo": "26163",
+      "nombre_espacio_academico": "REDES DE DATOS II (RF 3)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "GAONA GARCIA PAULO ALONSO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "GAONA GARCIA PAULO ALONSO"
+        }
+      ]
+    },
+    {
+      "codigo": "26164",
+      "nombre_espacio_academico": "REDES DE DATOS III (RF 3)",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 508",
+          "docente": "JARAMILLO MORENO BEATRIZ ELISA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 507",
+          "docente": "JARAMILLO MORENO BEATRIZ ELISA"
+        }
+      ]
+    },
+    {
+      "codigo": "26170",
+      "nombre_espacio_academico": "INTELIGENCIA ARTIFICIAL I (RF 5)",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": "PEÑA REYES ANA MARIA"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "PEÑA REYES ANA MARIA"
+        }
+      ]
+    },
+    {
+      "codigo": "26171",
+      "nombre_espacio_academico": "CIBERNETICA I (RF 5)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "SUAREZ PARRA CESAR AUGUSTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 204",
+          "docente": "SUAREZ PARRA CESAR AUGUSTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26173",
+      "nombre_espacio_academico": "CIBERNETICA II (RF 5)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": "SUAREZ PARRA CESAR AUGUSTO"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 703",
+          "docente": "SUAREZ PARRA CESAR AUGUSTO"
+        }
+      ]
+    },
+    {
+      "codigo": "26174",
+      "nombre_espacio_academico": "ECOLOGIA Y SOCIEDAD",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "JUEVES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 201",
+          "docente": "RAMIREZ VALENCIA MAGNOLIA"
+        }
+      ]
+    },
+    {
+      "codigo": "26175",
+      "nombre_espacio_academico": "HUMANIDADES DIGITALES",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 403",
+          "docente": "REINA RODRIGUEZ CARLOS ARTURO"
+        }
+      ]
+    },
+    {
+      "codigo": "26178",
+      "nombre_espacio_academico": "AUDITORIA DE TECNOLOGIAS DE LA INFORMACION (RF 4)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 501",
+          "docente": "MUÑOZ GARZON MABEL RUBIELA"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 401",
+          "docente": "MUÑOZ GARZON MABEL RUBIELA"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 401",
+          "docente": "MUÑOZ GARZON MABEL RUBIELA"
+        }
+      ]
+    },
+    {
+      "codigo": "26179",
+      "nombre_espacio_academico": "BASES DE DATOS DISTRIBUIDAS (RF 2)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": null
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": null
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "26180",
+      "nombre_espacio_academico": "BASES DE DATOS NOSQL (RF 2)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": null
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": null
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "26182",
+      "nombre_espacio_academico": "COMPUTACION EN LA NUBE (RF 1)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MARTES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "14-16",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 503",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26184",
+      "nombre_espacio_academico": "EMPRENDIMIENTO E IDEAS DE NEGOCIO EN TI (RF 4)",
+      "GRP": "020-82",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 203",
+          "docente": "NAVARRETE LOPEZ ABEL ANTONIO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "16-18",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 307",
+          "docente": "NAVARRETE LOPEZ ABEL ANTONIO"
+        }
+      ]
+    },
+    {
+      "codigo": "26189",
+      "nombre_espacio_academico": "INGENIERIA DE SOFTWARE PARA LA WEB BACKEND (RF 1)",
+      "GRP": "020-81",
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 706",
+          "docente": null
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 707",
+          "docente": null
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "12-14",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 501",
+          "docente": null
+        }
+      ]
+    },
+    {
+      "codigo": "26193",
+      "nombre_espacio_academico": "INTELIGENCIA DE NEGOCIOS Y BIGDATA (RF 2)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 111",
+          "docente": "VANEGAS AYALA SEBASTIAN CAMILO"
+        },
+        {
+          "dia": "MIERCOLES",
+          "hora": "12-14",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 110",
+          "docente": "VANEGAS AYALA SEBASTIAN CAMILO"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "10-12",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 702",
+          "docente": "VANEGAS AYALA SEBASTIAN CAMILO"
+        }
+      ]
+    },
+    {
+      "codigo": "26196",
+      "nombre_espacio_academico": "MACHINE LEARNING (RF 5)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "MIERCOLES",
+          "hora": "6-8",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 111",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        },
+        {
+          "dia": "VIERNES",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "SALA DE INFORMATICA 412",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        },
+        {
+          "dia": "SABADO",
+          "hora": "6-8",
+          "sede": "CALLE 40",
+          "edificio": "ADMINISTRATIVO",
+          "salon": "SALA ESPECIALIZADA 403",
+          "docente": "SIERRA VIRGUEZ CARLOS ANDRES"
+        }
+      ]
+    },
+    {
+      "codigo": "26197",
+      "nombre_espacio_academico": "MECANISMOS DE SEGURIDAD INFORMATICA (RF 3)",
+      "GRP": null,
+      "horario": [
+        {
+          "dia": "LUNES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "SALCEDO PARRA OCTAVIO JOSE"
+        },
+        {
+          "dia": "MARTES",
+          "hora": "8-10",
+          "sede": "CALLE 40",
+          "edificio": "SABIO CALDAS",
+          "salon": "AULA 311",
+          "docente": "SALCEDO PARRA OCTAVIO JOSE"
+        },
+        {
+          "dia": "JUEVES",
+          "hora": "8-10",
+          "sede": "UNIVERSIDAD ECCI",
+          "edificio": "ECCI S",
+          "salon": "AULA 109",
+          "docente": "SALCEDO PARRA OCTAVIO JOSE"
+        }
+      ]
+    }
+  ]
+}

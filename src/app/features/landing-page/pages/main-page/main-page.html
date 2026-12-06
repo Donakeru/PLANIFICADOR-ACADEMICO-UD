@@ -1,0 +1,71 @@
+<section class="landing-page relative isolate overflow-hidden bg-page px-6 py-[clamp(3rem,8vw,7rem)] max-[30rem]:px-4" aria-labelledby="landing-title">
+  <div class="landing-glow landing-glow--primary" aria-hidden="true"></div>
+  <div class="landing-glow landing-glow--secondary" aria-hidden="true"></div>
+
+  <div class="landing-content mx-auto grid w-full max-w-7xl items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
+    <div class="max-w-3xl">
+      <p class="eyebrow">Sociedad de Innovación y Desarrollo</p>
+      <h1 id="landing-title" class="mt-4 text-[clamp(2.4rem,6vw,5rem)] font-black leading-[0.98] tracking-tight text-ink">
+        Organiza tu semestre con claridad.
+      </h1>
+      <p class="mt-6 max-w-2xl text-base leading-relaxed text-muted sm:text-lg">
+        Consulta tus materias, revisa los grupos disponibles y construye un horario académico que se adapte a ti.
+      </p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a class="inline-flex min-h-12 items-center justify-center rounded-xl bg-brand px-5 py-3 text-sm font-bold text-white shadow-lg transition hover:-translate-y-px hover:brightness-105 focus-visible:outline-3 focus-visible:outline-brand focus-visible:outline-offset-3" href="/academic-planner">
+          Abrir planificador
+          <svg class="ml-2 size-4" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 12h13M13 6l6 6-6 6"></path>
+          </svg>
+        </a>
+        <a class="inline-flex min-h-12 items-center justify-center rounded-xl border border-line bg-surface px-5 py-3 text-sm font-bold text-ink transition hover:border-brand hover:text-brand focus-visible:outline-3 focus-visible:outline-brand focus-visible:outline-offset-3" href="#como-funciona">
+          Conoce la herramienta
+        </a>
+      </div>
+    </div>
+
+    <div class="relative rounded-3xl border border-line bg-surface p-5 shadow-2xl sm:p-7">
+      <div class="mb-5 flex items-center justify-between">
+        <div>
+          <p class="section-kicker">Tu semana</p>
+          <h2 class="mt-1 text-xl font-bold text-ink">Un horario a tu medida</h2>
+        </div>
+        <span class="rounded-full bg-brand-soft px-3 py-1 text-xs font-extrabold text-brand">2026-1</span>
+      </div>
+      <div class="grid grid-cols-5 gap-2 text-center text-[0.65rem] font-bold text-muted">
+        <span></span><span>LUN</span><span>MAR</span><span>MIÉ</span><span>JUE</span>
+      </div>
+      <div class="mt-2 grid grid-cols-5 gap-2">
+        <span class="py-3 text-[0.65rem] font-bold text-muted">08:00</span>
+        <span class="col-span-2 rounded-lg bg-brand-soft p-3 text-left text-[0.65rem] font-bold text-brand">Cálculo<br /><span class="font-normal text-muted">Grupo 02</span></span>
+        <span class="rounded-lg bg-pink-soft p-3 text-left text-[0.65rem] font-bold text-[var(--color-secondary)]">Física<br /><span class="font-normal text-muted">Grupo 01</span></span>
+        <span></span>
+        <span class="py-3 text-[0.65rem] font-bold text-muted">10:00</span>
+        <span class="rounded-lg bg-amber-100 p-3 text-left text-[0.65rem] font-bold text-amber-700 dark:bg-amber-300/15 dark:text-amber-200">Programación<br /><span class="font-normal text-muted">Grupo 04</span></span>
+        <span class="col-span-2 rounded-lg bg-violet-100 p-3 text-left text-[0.65rem] font-bold text-violet-700 dark:bg-violet-300/15 dark:text-violet-200">Bases de datos<br /><span class="font-normal text-muted">Grupo 02</span></span>
+      </div>
+      <div class="mt-5 flex items-center gap-2 rounded-xl border border-line bg-page p-3 text-xs text-muted">
+        <span class="grid size-7 place-items-center rounded-full bg-brand-soft text-brand">✓</span>
+        <span>Detectamos conflictos antes de elegir un grupo.</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="como-funciona" class="landing-content mx-auto mt-20 grid w-full max-w-7xl gap-4 sm:grid-cols-3">
+    <article class="rounded-2xl border border-line bg-surface p-5">
+      <span class="grid size-10 place-items-center rounded-xl bg-brand-soft font-black text-brand">01</span>
+      <h2 class="mt-5 text-base font-bold text-ink">Elige tu proyecto</h2>
+      <p class="mt-2 text-sm leading-relaxed text-muted">Encuentra rápidamente el programa académico al que perteneces.</p>
+    </article>
+    <article class="rounded-2xl border border-line bg-surface p-5">
+      <span class="grid size-10 place-items-center rounded-xl bg-pink-soft font-black text-[var(--color-secondary)]">02</span>
+      <h2 class="mt-5 text-base font-bold text-ink">Agrega tus materias</h2>
+      <p class="mt-2 text-sm leading-relaxed text-muted">Explora los grupos y compara horarios desde un solo lugar.</p>
+    </article>
+    <article class="rounded-2xl border border-line bg-surface p-5">
+      <span class="grid size-10 place-items-center rounded-xl bg-amber-100 font-black text-amber-700 dark:bg-amber-300/15 dark:text-amber-200">03</span>
+      <h2 class="mt-5 text-base font-bold text-ink">Construye tu horario</h2>
+      <p class="mt-2 text-sm leading-relaxed text-muted">El calendario se actualiza y te avisa cuando hay cruces.</p>
+    </article>
+  </div>
+</section>

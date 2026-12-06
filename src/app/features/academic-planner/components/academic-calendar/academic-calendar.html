@@ -1,0 +1,54 @@
+<section class="calendar-card min-w-0 rounded-2xl border border-line bg-surface p-5 shadow-lg max-[42rem]:p-3" aria-labelledby="calendar-title">
+  <div class="calendar-heading mb-4 flex items-center justify-between gap-3">
+    <div>
+      <p class="section-kicker">Vista semanal</p>
+      <h2 id="calendar-title" class="mt-1 text-base font-bold text-ink">Horario de clases</h2>
+    </div>
+    <span class="calendar-range shrink-0 rounded-full bg-surface-hover px-2.5 py-1 text-xs font-extrabold text-muted">06:00 — 22:00</span>
+  </div>
+
+  <div class="calendar-scroll overflow-x-auto pb-1">
+    <div class="calendar-grid">
+      <div class="calendar-corner">Hora</div>
+      @for (day of days; track day.key) {
+        <div class="day-header" [style.gridColumn]="day.index + 2" [style.gridRow]="1">
+          <span class="day-full-name">{{ day.label }}</span>
+          <span class="day-short-name">{{ day.shortLabel }}</span>
+        </div>
+      }
+
+      @for (slot of timeSlots; track slot.start) {
+        <div class="time-label" [style.gridColumn]="1" [style.gridRow]="slot.gridRow">
+          {{ slot.label }}
+        </div>
+        @for (day of days; track day.key) {
+          <div class="calendar-cell" [style.gridColumn]="day.index + 2" [style.gridRow]="slot.gridRow"></div>
+        }
+      }
+
+      @for (block of blocks; track block.subjectName + block.group + block.day + block.range) {
+        <article
+          [class]="'calendar-block calendar-block--' + block.colorIndex + ' text-ink'"
+          [style.gridColumn]="block.gridColumn"
+          [style.gridRow]="block.gridRow"
+          [attr.aria-label]="block.subjectName + ', ' + block.day + ' ' + block.range"
+        >
+          <strong>{{ block.subjectName }}</strong>
+          <span>Grupo {{ block.group }} · {{ block.range }}</span>
+          <small>{{ block.teacher }}</small>
+          <small>{{ block.location }}</small>
+        </article>
+      }
+    </div>
+  </div>
+
+  @if (blocks.length === 0) {
+    <div class="empty-calendar-message flex flex-col items-center gap-1.5 px-4 pb-1 pt-6 text-center text-muted">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 5.5h16v15H4zM8 3.5v4M16 3.5v4M4 10h16"></path>
+      </svg>
+      <p class="m-0 text-sm font-bold text-ink">Tu calendario está vacío</p>
+      <span class="text-xs">Busca una materia y selecciona un grupo para ubicarla en el horario.</span>
+    </div>
+  }
+</section>

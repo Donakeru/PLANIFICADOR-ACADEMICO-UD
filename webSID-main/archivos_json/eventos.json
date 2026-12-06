@@ -1,0 +1,59 @@
+[ 
+ {
+    "id": "act-04",
+    "titulo":"curso de Lógica y Algorítmica",
+    "descripcion": " Este curso está diseñado bajo un enfoque de programación competitiva de alto rendimiento. Durante las sesiones, los participantes elevarán su pensamiento lógico, optimizarán sus habilidades de resolución de problemas bajo presión y abordarán algoritmos y estructuras de datos avanzados mediante el desarrollo sistemático de ejercicios y retos característicos de maratones de programación internacionales. Las clases seran los miércoles de 10am a 12pm de manera precensial y los sábados de 1pm a 3pm de manera virtual",
+    "categoria": "Curso",
+    "estado": "terminada",
+    "fechaInicio": "2026-09-09",
+    "fechaFin": "",
+    "horaInicio": "",
+    "horaFin": "",
+    "lugar": "",
+    "link": "",
+    "colorAccent": "#F54927"
+  },
+ {
+    "id": "act-01",
+    "titulo": "Charla de modalidades de grados",
+    "descripcion": "¿Dudas sobre las modalidades de grado? Conéctate a nuestro Live de Instagram o visítanos en la oficina del grupo. Explicaremos las opciones disponibles y resolveremos tus preguntas en directo. ¡No te lo pierdas!",
+    "categoria": "Charla",
+    "estado": "terminada",
+    "fechaInicio": "2026-09-04",
+    "fechaFin": "",
+    "horaInicio": "12:00",
+    "horaFin": "13:00",
+    "lugar": "edificio administrativo, Piso 3, Oficina 1",
+    "link": "https://www.instagram.com/sid.ud/",
+    "colorAccent": "#b6f472"
+  },
+   {
+    "id": "act-02",
+    "titulo": "COMPETENCIA BASE DE DATOS",
+    "descripcion": "¿Te apasiona el manejo de la información y buscas poner a prueba tus capacidades técnicas? Te invitamos a inscribirte en la Competencia de Bases de Datos. El evento cuenta con tres categorías (Nivel 1, Nivel 2 y Nivel 3) adaptadas para todos los niveles de experiencia. ¡No te lo pierdas!",
+    "categoria": "competencia",
+    "estado": "terminada",
+    "fechaInicio": "2026-10-02",
+    "fechaFin": "",
+    "horaInicio": "",
+    "horaFin": "",
+    "lugar": "edeficio sabio caldas",
+    "link": "/webSID/inscripcion-competencias/inscripcion-competencias.html",
+    "colorAccent": "#69140e"
+    },
+    {
+    "id": "act-03",
+    "titulo": "MARATON DE PROGRAMACIÓN",
+    "descripcion": "¿Listo para el reto definitivo de código? Participa en la Maratón de Programación y demuestra tu talento analítico. Contamos con categorías para todos los perfiles: Básico, Intermedio, Avanzado y Élite. ¡Forma tu equipo y inscríbete hoy mismo!",
+    "categoria": "competencia",
+    "estado": "terminada",
+    "fechaInicio": "2026-10-09",
+    "fechaFin": "",
+    "horaInicio": "",
+    "horaFin": "",
+    "lugar": "edeficio sabio caldas",
+    "link": "/webSID/inscripcion-competencias/inscripcion-competencias.html",
+    "colorAccent": "#054050"
+    }
+  
+]

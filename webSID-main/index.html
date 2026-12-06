@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es" class="dark">
+
+<head>
+    <script>
+    // Se ejecuta de inmediato antes de que el navegador renderice el <body>
+    (function() {
+        const theme = localStorage.getItem('theme');
+        // Si la preferencia guardada es 'dark' o si es la primera vez (null), forzar 'dark'
+        if (theme === 'dark' || !theme) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    })();
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - SID (Sociedad de Innovación y Desarrollo)</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brandDark: '#0b1319',
+                        cardDark: '#121e28',
+                        primaryAccent: '#38bdf8',
+                        pinkAccent: '#f472b6'
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts & Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Poppins:wght@600;700;900&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Animación decorativa de la mascota (Hero) -->
+    <style>
+        @keyframes mascota-float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(-1.5deg); }
+        }
+
+        .mascota-float {
+            animation: mascota-float 4.5s ease-in-out infinite;
+            transition: transform 0.4s ease;
+            will-change: transform;
+        }
+
+        .mascota-float:hover {
+            transform: scale(1.04) rotate(1.5deg);
+        }
+
+        @keyframes mascota-blob-pulse {
+            0%, 100% { transform: scale(1); opacity: 0.55; }
+            50% { transform: scale(1.18); opacity: 0.9; }
+        }
+
+        .mascota-blob {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(40px);
+            pointer-events: none;
+            z-index: 0;
+            animation: mascota-blob-pulse 6s ease-in-out infinite;
+        }
+
+        .mascota-blob-sky {
+            width: 180px;
+            height: 180px;
+            top: -30px;
+            left: -30px;
+            background: #38bdf8;
+            opacity: 0.15;
+        }
+
+        .mascota-blob-pink {
+            width: 160px;
+            height: 160px;
+            bottom: -30px;
+            right: -30px;
+            background: #f472b6;
+            opacity: 0.15;
+            animation-delay: 2s;
+        }
+
+        .dark .mascota-blob-sky,
+        .dark .mascota-blob-pink {
+            opacity: 0.25;
+        }
+
+        /* Respeta a las personas que prefieren menos movimiento en pantalla */
+        @media (prefers-reduced-motion: reduce) {
+            .mascota-float,
+            .mascota-blob {
+                animation: none;
+            }
+        }
+    </style>
+</head>
+
+<body
+    class="bg-slate-50 dark:bg-[#0b1319] text-slate-900 dark:text-white min-h-screen flex flex-col font-sans selection:bg-sky-500 selection:text-white transition-colors duration-300">
+
+    <!-- Header / Navigation -->
+   <div id="header-container"></div>
+
+    <!-- Main Content -->
+    <main id="main-content" class="flex-grow max-w-7xl mx-auto px-6 py-10 w-full">
+        <!-- Hero Section -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center mb-20">
+            <div class="space-y-6">
+                <span
+                    class="inline-flex items-center gap-2 bg-sky-100 dark:bg-sky-950/60 text-sky-700 dark:text-sky-400 border border-sky-300 dark:border-sky-800/40 text-xs px-3 py-1.5 rounded-full font-semibold uppercase tracking-wider">
+                    <span class="material-symbols-outlined text-xs">rocket_launch</span> Innovación Continua
+                </span>
+                <h1 class="text-4xl md:text-5xl font-black leading-tight text-slate-900 dark:text-white">
+                    Forjando el futuro del <span class="text-sky-500 dark:text-sky-400">desarrollo</span> y la <span
+                        class="text-pink-500 dark:text-pink-400">innovación.</span>
+                </h1>
+
+                <!-- Próximos Eventos (Carrusel) -->
+                <div id="proximo-evento-card"
+                    class="bg-slate-100 dark:bg-[#121e28] border border-slate-200 dark:border-white/5 rounded-2xl p-5 space-y-4 max-w-md shadow-sm dark:shadow-none">
+                    <div class="flex justify-between items-center">
+                        <span class="text-sm font-bold flex items-center gap-2 text-slate-800 dark:text-white">
+                            <span
+                                class="material-symbols-outlined text-amber-500 dark:text-amber-400 text-base">calendar_month</span>
+                            Próximos Eventos
+                        </span>
+                        <div class="flex items-center gap-1">
+                            <button id="proximo-evento-prev"
+                                class="p-1 rounded-full hover:bg-slate-200 dark:hover:bg-white/10 text-slate-500 dark:text-slate-400 transition-colors"
+                                aria-label="Evento anterior">
+                                <span class="material-symbols-outlined text-lg">chevron_left</span>
+                            </button>
+                            <button id="proximo-evento-next"
+                                class="p-1 rounded-full hover:bg-slate-200 dark:hover:bg-white/10 text-slate-500 dark:text-slate-400 transition-colors"
+                                aria-label="Siguiente evento">
+                                <span class="material-symbols-outlined text-lg">chevron_right</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="relative overflow-hidden">
+                        <div id="proximo-evento-track" class="flex transition-transform duration-500 ease-in-out">
+                            <!-- Slides dinámicos (JS) -->
+                            <p class="text-xs text-slate-500 dark:text-slate-400 shrink-0 w-full">Cargando eventos...
+                            </p>
+                        </div>
+                    </div>
+
+                    <div id="proximo-evento-dots" class="flex items-center justify-center gap-1.5">
+                        <!-- Dots dinámicos (JS) -->
+                    </div>
+
+                    <div class="flex gap-3 pt-1">
+                        <a href="cronograma.html"
+                            class="border border-pink-400/50 text-pink-600 dark:text-pink-300 hover:bg-pink-500/10 font-semibold text-xs px-4 py-2 rounded-xl transition-all flex items-center gap-1">
+                            Ver Cronograma <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Imagen Mascota -->
+            <div
+                class="relative overflow-hidden bg-slate-100 dark:bg-[#121e28] border border-slate-200 dark:border-white/5 rounded-3xl p-8 flex justify-center items-center shadow-sm dark:shadow-none">
+                <div class="mascota-blob mascota-blob-sky" aria-hidden="true"></div>
+                <div class="mascota-blob mascota-blob-pink" aria-hidden="true"></div>
+                <img src="assets/pacha/Mesa de trabajo 21 copia 8-8.png" alt="Oso SID"
+                    class="mascota-float relative z-10 w-full max-w-sm object-contain" />
+            </div>
+        </section>
+
+        <!-- Section: ¿Qué hacemos? -->
+        <section class="space-y-8 mb-20">
+            <div class="text-center space-y-2">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white">¿Qué hacemos?</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-sm max-w-xl mx-auto">
+                    Explora nuestras principales áreas de acción, diseñadas para potenciar tus habilidades y conectarte
+                    con el ecosistema tecnológico.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div
+                    class="bg-slate-100 dark:bg-[#121e28] border border-slate-200 dark:border-white/5 rounded-2xl p-6 md:col-span-2 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-slate-800 dark:text-white">Cursos Intensivos</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">Formación técnica avanzada en desarrollo
+                            web, IA y diseño UI/UX.</p>
+                    </div>
+                    <span
+                        class="material-symbols-outlined text-sky-500 dark:text-sky-400 bg-sky-100 dark:bg-sky-950/50 p-3 rounded-xl">school</span>
+                </div>
+
+                <div
+                    class="bg-slate-100 dark:bg-[#121e28] border border-slate-200 dark:border-white/5 rounded-2xl p-6 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-slate-800 dark:text-white">Actividades</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">Hackathons, meetups y talleres prácticos
+                            semanales.</p>
+                    </div>
+                    <span
+                        class="material-symbols-outlined text-pink-500 dark:text-pink-400 bg-pink-100 dark:bg-pink-950/50 p-3 rounded-xl">hub</span>
+                </div>
+
+                <div
+                    class="bg-slate-100 dark:bg-[#121e28] border border-slate-200 dark:border-white/5 rounded-2xl p-6 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-slate-800 dark:text-white">Proyectos</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">Desarrollo de soluciones reales para la
+                            comunidad universitaria.</p>
+                    </div>
+                    <span
+                        class="material-symbols-outlined text-amber-500 dark:text-amber-400 bg-amber-100 dark:bg-amber-950/50 p-3 rounded-xl">code</span>
+                </div>
+
+                <div
+                    class="bg-slate-100 dark:bg-[#121e28] border border-slate-200 dark:border-white/5 rounded-2xl p-6 md:col-span-2 flex justify-between items-start">
+                    <div>
+                        <h3 class="text-xl font-bold mb-2 text-slate-800 dark:text-white">Comunidad Activa</h3>
+                        <p class="text-slate-600 dark:text-slate-400 text-sm">Red de networking con estudiantes,
+                            egresados y profesionales del sector tecnológico.</p>
+                    </div>
+                    <span
+                        class="material-symbols-outlined text-sky-500 dark:text-sky-400 bg-sky-100 dark:bg-sky-950/50 p-3 rounded-xl">groups</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Momentos SID -->
+        <section class="space-y-8">
+            <div class="text-center space-y-2">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white">Momentos SID</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-sm">Un vistazo a nuestro día a día, talleres y
+                    encuentros.</p>
+            </div>
+
+            <div id="momentos-carousel"
+                class="relative bg-slate-100 dark:bg-[#121e28] border border-slate-200 dark:border-white/5 rounded-3xl overflow-hidden">
+                <div id="momentos-carousel-track" class="flex transition-transform duration-500 ease-in-out">
+                    <!-- Slides dinámicos (JS) -->
+                </div>
+
+                <button id="momentos-prev-btn"
+                    class="absolute left-3 top-1/2 -translate-y-1/2 z-20 p-2 rounded-full bg-white/80 dark:bg-[#0b1319]/80 hover:bg-white dark:hover:bg-[#0b1319] text-slate-700 dark:text-white shadow-md transition-all"
+                    aria-label="Imagen anterior">
+                    <span class="material-symbols-outlined">chevron_left</span>
+                </button>
+                <button id="momentos-next-btn"
+                    class="absolute right-3 top-1/2 -translate-y-1/2 z-20 p-2 rounded-full bg-white/80 dark:bg-[#0b1319]/80 hover:bg-white dark:hover:bg-[#0b1319] text-slate-700 dark:text-white shadow-md transition-all"
+                    aria-label="Siguiente imagen">
+                    <span class="material-symbols-outlined">chevron_right</span>
+                </button>
+
+                <div id="momentos-carousel-dots" class="absolute bottom-3 left-1/2 -translate-x-1/2 z-20 flex gap-2">
+                    <!-- Dots dinámicos (JS) -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- Unified Footer -->
+    <div id="footer-container"></div>
+
+    <!-- Shared JavaScript -->
+    <script src="script.js"></script>
+    <script src="components/components.js"></script>
+    
+</body>
+
+</html>

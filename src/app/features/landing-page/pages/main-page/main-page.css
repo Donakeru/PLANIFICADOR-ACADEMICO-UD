@@ -1,0 +1,50 @@
+:host {
+  display: block;
+}
+
+.landing-page {
+  background:
+    radial-gradient(circle at 8% 12%, var(--color-primary-soft), transparent 28%),
+    radial-gradient(circle at 92% 24%, var(--color-secondary-soft), transparent 26%),
+    var(--color-background);
+}
+
+.landing-glow {
+  position: absolute;
+  z-index: -1;
+  width: clamp(10rem, 24vw, 20rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  filter: blur(2px);
+  opacity: 0.65;
+  pointer-events: none;
+}
+
+.landing-glow--primary {
+  top: 30%;
+  left: -8rem;
+  background: var(--color-primary-soft);
+}
+
+.landing-glow--secondary {
+  right: -8rem;
+  bottom: 12%;
+  background: var(--color-secondary-soft);
+}
+
+.section-kicker {
+  margin: 0;
+  color: var(--color-primary-container);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.landing-page svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}

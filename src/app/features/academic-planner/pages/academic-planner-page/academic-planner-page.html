@@ -1,0 +1,200 @@
+@if (!isPlannerReady()) {
+  <section class="planner-page relative isolate grid min-h-[calc(100dvh-11rem)] place-items-center overflow-hidden bg-page px-6 py-[clamp(2rem,7vw,5.5rem)] max-[30rem]:px-4" aria-labelledby="planner-title">
+    <div class="planner-orb planner-orb--primary" aria-hidden="true"></div>
+    <div class="planner-orb planner-orb--secondary" aria-hidden="true"></div>
+
+    <article class="planner-card w-full max-w-[35rem] rounded-3xl border border-line bg-surface p-[clamp(1.5rem,5vw,3rem)] text-center shadow-xl max-[30rem]:rounded-2xl">
+      <div class="planner-icon mx-auto mb-5 grid size-14 place-items-center rounded-2xl border border-brand text-brand" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <rect x="3.5" y="5" width="17" height="15.5" rx="2"></rect>
+          <path d="M7.5 3.5v3M16.5 3.5v3M3.5 9h17M7.5 12.5h.01M11.5 12.5h.01M15.5 12.5h.01M7.5 16h.01M11.5 16h.01"></path>
+        </svg>
+      </div>
+
+      <p class="eyebrow">Planificador académico</p>
+      <h1 id="planner-title" class="mx-auto mt-2.5 max-w-[25rem] text-[clamp(1.65rem,4vw,2.25rem)] font-extrabold leading-tight text-ink">Comencemos por tu proyecto curricular</h1>
+      <p class="planner-description mx-auto mt-4 max-w-[28rem] text-[0.95rem] leading-relaxed text-muted">
+        Selecciona el programa al que perteneces para consultar sus materias y organizar tu horario.
+      </p>
+
+      <form class="planner-form mt-8 flex flex-col gap-5 text-left" novalidate (submit)="continueToPlanner($event)">
+        <app-autocomplete
+          id="curricular-project"
+          label="Proyecto curricular"
+          placeholder="Busca tu proyecto curricular"
+          [options]="curricularProjects"
+          [value]="selectedProject()"
+          (valueChange)="updateProject($event)"
+        />
+
+        <button class="continue-button inline-flex min-h-13 items-center justify-center gap-2.5 rounded-xl bg-brand px-5 py-3 text-[0.95rem] font-bold text-white shadow-md transition hover:-translate-y-px hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-45" type="submit" [disabled]="!hasValidProject() || isLoading()">
+          @if (isLoading()) {
+            Cargando materias...
+          } @else {
+            Continuar
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h13M13 6l6 6-6 6"></path>
+            </svg>
+          }
+        </button>
+      </form>
+
+      @if (errorMessage()) {
+        <p class="error-message mt-5 rounded-xl border border-rose-300 bg-rose-50/80 p-3.5 text-sm leading-relaxed text-rose-700 dark:border-rose-400/40 dark:bg-rose-400/10 dark:text-rose-300" role="alert">{{ errorMessage() }}</p>
+      }
+    </article>
+  </section>
+} @else {
+  <section class="planner-workspace min-h-[calc(100dvh-11rem)] overflow-x-hidden bg-page px-4 py-[clamp(1.5rem,4vw,3.5rem)]" aria-labelledby="workspace-title">
+    <header class="workspace-header mb-6 flex items-end justify-between gap-4">
+      <div>
+        <p class="eyebrow">{{ catalog()?.facultad }}</p>
+        <h1 id="workspace-title" class="mt-1.5 text-[clamp(1.75rem,4vw,2.5rem)] font-extrabold leading-tight text-ink">Planificador académico</h1>
+        <p class="workspace-subtitle mt-1 text-sm leading-relaxed text-muted">{{ selectedProject() }}</p>
+      </div>
+      <button class="change-project-button inline-flex min-h-10 items-center justify-center rounded-lg border border-line bg-surface px-4 py-2 text-xs font-bold text-muted transition hover:border-brand hover:text-brand" type="button" (click)="resetPlanner()">
+        Cambiar proyecto
+      </button>
+    </header>
+
+    <div class="planner-layout grid min-w-0 items-stretch gap-5">
+      <aside class="planner-sidebar flex min-w-0 w-full flex-col gap-5" aria-label="Materias y grupos">
+        <section class="selection-card relative z-[5] min-w-0 w-full overflow-visible rounded-2xl border border-line bg-surface p-5 shadow-lg">
+          <div class="section-heading mb-4 flex items-start justify-between gap-3">
+            <div>
+              <p class="section-kicker">Agregar materias</p>
+              <h2 class="mt-1 text-base font-bold text-ink">Busca una materia</h2>
+            </div>
+            <span class="subject-count shrink-0 rounded-full bg-brand-soft px-2.5 py-1 text-xs font-extrabold text-brand">{{ subjectOptions().length }}</span>
+          </div>
+
+          <app-autocomplete
+            id="academic-subject"
+            label="Materia"
+            placeholder="Escribe el nombre o código"
+            [options]="subjectOptions()"
+            [value]="subjectQuery()"
+            (valueChange)="updateSubject($event)"
+            (optionSelected)="addSubject($event)"
+          />
+
+          <p class="list-helper mt-4 text-xs leading-relaxed text-muted">
+            Selecciona una materia del buscador para agregarla a tu lista. Los grupos se eligen allí mismo.
+          </p>
+        </section>
+
+        <section class="selected-card relative z-[1] min-w-0 w-full overflow-hidden rounded-2xl border border-line bg-surface p-5 shadow-lg" aria-labelledby="selected-title">
+          <div class="section-heading mb-4 flex items-start justify-between gap-3">
+            <div>
+              <p class="section-kicker">Configuración del horario</p>
+              <h2 id="selected-title" class="mt-1 text-base font-bold text-ink">Materias escogidas</h2>
+            </div>
+            <span class="subject-count shrink-0 rounded-full bg-brand-soft px-2.5 py-1 text-xs font-extrabold text-brand">{{ selectedSubjectKeys().length }}</span>
+          </div>
+
+          @if (subjectGroups().length > 0) {
+            <div class="subject-list">
+              @for (subject of subjectGroups(); track subject.key) {
+                <details class="subject-tab min-w-0 overflow-hidden rounded-2xl border border-line bg-surface" open>
+                  <summary class="flex items-center justify-between gap-2 p-3">
+                    <span class="subject-summary-main flex min-w-0 items-center gap-2.5">
+                      <span class="subject-summary-icon grid size-8 shrink-0 place-items-center rounded-[0.4rem] border border-current text-ink opacity-80" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                          <path d="M6 4.5h9l3 3V20H6zM15 4.5V8h3M9 12h6M9 15.5h6"></path>
+                        </svg>
+                      </span>
+                      <span class="subject-summary-copy flex min-w-0 flex-col gap-1">
+                        <span class="subject-code text-[0.68rem] font-extrabold text-muted">{{ subject.code }}</span>
+                        <strong class="truncate text-xs text-ink">{{ subject.name }}</strong>
+                      </span>
+                    </span>
+                    <span class="subject-summary-meta flex shrink-0 items-center gap-1 text-[0.68rem] text-muted">
+                      @if (subject.selectedGroup) {
+                        <span class="selected-summary">{{ subject.selectedGroup }}</span>
+                      } @else {
+                        <span>Elegir grupo</span>
+                      }
+                      <button
+                        class="subject-remove grid size-6 place-items-center rounded-full p-1 text-muted transition hover:bg-rose-500/10 hover:text-rose-700"
+                        type="button"
+                        [attr.aria-label]="'Quitar ' + subject.name"
+                        (click)="$event.preventDefault(); $event.stopPropagation(); removeSubject(subject.key)"
+                      >
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"></path>
+                        </svg>
+                      </button>
+                      <span class="summary-chevron" aria-hidden="true">⌄</span>
+                    </span>
+                  </summary>
+
+                  <div class="subject-tab-content" [class.has-many-groups]="subject.groups.length > 4">
+                    @for (group of subject.groups; track group.key) {
+                      <div
+                        class="group-option flex w-full items-center gap-1 rounded-[0.6rem] border border-line bg-surface-hover p-1"
+                        [class.has-conflict]="group.conflicts.length > 0"
+                        [class.is-selected]="group.isSelected"
+                      >
+                        <button
+                          class="group-select flex min-w-0 flex-1 flex-col gap-0.5 bg-transparent p-1.5 text-left text-ink"
+                          type="button"
+                          [disabled]="group.isDisabled"
+                          (click)="selectGroup(subject.key, group)"
+                        >
+                          <span class="group-option-header flex items-center justify-between gap-2">
+                            <strong class="truncate text-xs">{{ group.label }}</strong>
+                            @if (group.isSelected) {
+                              <span class="group-status group-status--selected text-[0.62rem] font-bold" aria-label="Grupo seleccionado">
+                                <svg class="check-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                  <path d="m5 12 4 4L19 6"></path>
+                                </svg>
+                              </span>
+                            } @else if (group.conflicts.length > 0) {
+                              <span class="group-status text-[0.62rem] font-bold">No disponible</span>
+                            } @else {
+                              <span class="group-status group-status--available text-[0.62rem] font-bold">Disponible</span>
+                            }
+                          </span>
+                          <span class="group-schedule truncate text-[0.64rem] leading-tight text-muted">{{ formatCompactSchedule(group.offering) }}</span>
+                          @if (group.isDisabled && group.disabledReason) {
+                            <span class="group-reason text-[0.64rem] leading-tight text-rose-700">{{ group.disabledReason }}</span>
+                          }
+                        </button>
+                        <button
+                          class="group-details grid size-8 shrink-0 place-items-center rounded-lg p-1.5 text-muted transition hover:bg-brand-soft hover:text-brand"
+                          type="button"
+                          [attr.aria-label]="'Ver detalles de ' + subject.name + ', ' + group.label"
+                          (click)="openGroupDetails(subject, group)"
+                        >
+                          <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M2.5 12s3.5-6 9.5-6 9.5 6 9.5 6-3.5 6-9.5 6-9.5-6-9.5-6Z"></path>
+                            <circle cx="12" cy="12" r="2.5"></circle>
+                          </svg>
+                        </button>
+                      </div>
+                    }
+                  </div>
+                </details>
+              }
+            </div>
+          } @else {
+            <p class="helper-message my-4 text-xs leading-relaxed text-muted">Usa el buscador para agregar materias a esta lista.</p>
+          }
+        </section>
+      </aside>
+
+      <app-academic-calendar [blocks]="calendarBlocks()" />
+    </div>
+  </section>
+}
+
+@if (activeDetails(); as details) {
+  <app-group-details-modal
+    [subjectCode]="details.subject.code"
+    [subjectName]="details.subject.name"
+    [groupLabel]="details.group.label"
+    [offering]="details.group.offering"
+    [conflictMessage]="details.group.conflicts.length > 0 ? details.group.disabledReason : ''"
+    (closed)="closeGroupDetails()"
+  />
+}

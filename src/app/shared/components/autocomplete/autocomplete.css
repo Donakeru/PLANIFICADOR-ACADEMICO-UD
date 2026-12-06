@@ -1,0 +1,28 @@
+:host {
+  display: block;
+}
+
+.search-icon circle,
+.search-icon path {
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 1.8;
+}
+
+.autocomplete-input::placeholder {
+  color: var(--color-text-muted);
+  opacity: 0.75;
+}
+
+.option-item.is-highlighted {
+  color: var(--color-primary-container);
+  background: var(--color-primary-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .autocomplete-input,
+  .option-item {
+    transition: none;
+  }
+}
